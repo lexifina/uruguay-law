@@ -1,0 +1,14 @@
+# FIJACION DE IMPUESTO. PATENTES DE GIRO (Ley Nº 7.455)
+
+Ley Nº 7.455 · promulgación 1922-01-31 · publicación 1922-02-02 · <https://www.impo.com.uy/bases/leyes/7455-1922>
+
+Firmantes: CAMPISTEGUY - R. VECINO - T. VIDAL BELO
+
+Diario Oficial: <https://www.impo.com.uy/diariooficial/1922/02/02/1>
+
+Texto tal como se publicó, vigente desde 1922-02-12 (codigo-civil-art-1).
+
+| Disposición | Archivo |
+| --- | --- |
+| Artículo 1 | [art-001.md](art-001.md) |
+| Artículo 2 | [art-002.md](art-002.md) |
