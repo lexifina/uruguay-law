@@ -1,0 +1,14 @@
+# AUTORIZACION PARA RESIDIR EN EL EXTRANJERO (Ley Nº 7.029)
+
+Ley Nº 7.029 · promulgación 1919-10-29 · publicación 1919-11-05 · <https://www.impo.com.uy/bases/leyes/7029-1919>
+
+Firmantes: BRUM - RUPRECHT
+
+Diario Oficial: <https://www.impo.com.uy/diariooficial/1919/11/05/2>
+
+Texto tal como se publicó, vigente desde 1919-11-15 (codigo-civil-art-1).
+
+| Disposición | Archivo |
+| --- | --- |
+| Artículo 1 | [art-001.md](art-001.md) |
+| Artículo 2 | [art-002.md](art-002.md) |
