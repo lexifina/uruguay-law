@@ -1,0 +1,15 @@
+# FIJACION DE IMPUESTO. CONTRIBUCION INMOBILIARIA. EXONERACION (Ley Nº 6.101)
+
+Ley Nº 6.101 · promulgación 1918-07-10 · publicación 1918-07-12 · <https://www.impo.com.uy/bases/leyes/6101-1918>
+
+Firmantes: VIERA - FEDERICO R. VIDIELLA
+
+Diario Oficial: <https://www.impo.com.uy/diariooficial/1918/07/12/2>
+
+Texto tal como se publicó, vigente desde 1918-07-22 (codigo-civil-art-1).
+
+| Disposición | Archivo |
+| --- | --- |
+| Artículo 1 | [art-001.md](art-001.md) |
+| Artículo 2 | [art-002.md](art-002.md) |
+| Artículo 3 | [art-003.md](art-003.md) |
