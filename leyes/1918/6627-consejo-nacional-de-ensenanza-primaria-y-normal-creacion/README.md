@@ -1,0 +1,19 @@
+# CONSEJO NACIONAL DE ENSEÑANZA PRIMARIA Y NORMAL. CREACION (Ley Nº 6.627)
+
+Ley Nº 6.627 · promulgación 1918-07-26 · publicación 1918-08-01 · <https://www.impo.com.uy/bases/leyes/6627-1918>
+
+Firmantes: VIERA - RODOLFO MEZZERA
+
+Diario Oficial: <https://www.impo.com.uy/diariooficial/1918/08/01/2>
+
+Texto actualizado de IMPO (la versión más antigua disponible como texto), vigente desde 1926-11-18 (ultima-modificacion).
+
+| Disposición | Archivo |
+| --- | --- |
+| Artículo 1 | [art-001.md](art-001.md) |
+| Artículo 2 | [art-002.md](art-002.md) |
+| Artículo 3 | [art-003.md](art-003.md) |
+| Artículo 4 | [art-004.md](art-004.md) |
+| Artículo 5 | [art-005.md](art-005.md) |
+| Artículo 6 | [art-006.md](art-006.md) |
+| Artículo 7 | [art-007.md](art-007.md) |
