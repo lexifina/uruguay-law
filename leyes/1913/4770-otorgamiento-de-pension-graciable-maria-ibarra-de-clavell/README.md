@@ -1,0 +1,12 @@
+# OTORGAMIENTO DE PENSION GRACIABLE. MARIA IBARRA DE CLAVELL. ROSA BLANCA CLAVELL (Ley Nº 4.770)
+
+Ley Nº 4.770 · promulgación 1913-07-22 · publicación 1913-08-30 · <https://www.impo.com.uy/bases/leyes/4770-1913>
+
+Diario Oficial: <https://www.impo.com.uy/diariooficial/1913/08/30/7>
+
+Texto actualizado de IMPO (la versión más antigua disponible como texto), vigente desde 1918-09-13 (ultima-modificacion).
+
+| Disposición | Archivo |
+| --- | --- |
+| Vistos y considerandos | [vistos.md](vistos.md) |
+| Artículo 1 | [art-001.md](art-001.md) |
