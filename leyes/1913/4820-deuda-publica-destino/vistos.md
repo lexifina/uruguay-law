@@ -1,0 +1,3 @@
+# Vistos y considerandos
+
+Fíjase el destino del producto líquido del empréstito contratado con el "Ethelburga Syndicate", para cancelación de saldos de créditos pendientes dispuestos por las Leyes Nos. 3.962 y 4.005, que determinaron la adquisición de acciones del Banco Hipotecario del Uruguay (BHU) y las expropiaciones para ensanche de los Parques Urbano y Central, el saldo restante se destinará al aumento del capital del Banco de la República Oriental del Uruguay (BROU). Determínanse las restituciones pertinentes a Rentas Generales por parte del Banco Hipotecario y la contribución anual a cargo de la Junta Económico Administrativa de Montevideo.
