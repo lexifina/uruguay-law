@@ -1,0 +1,14 @@
+# FUNCIONARIOS MILITARES. RETIROS. REINCORPORACION (Ley Nº 8.171)
+
+Ley Nº 8.171 · promulgación 1927-12-24 · publicación 1928-01-02 · <https://www.impo.com.uy/bases/leyes/8171-1927>
+
+Firmantes: CAMPISTEGUY  ESTANISLAO MENDOZA
+
+Diario Oficial: <https://www.impo.com.uy/diariooficial/1928/01/02/1>
+
+Texto tal como se publicó, vigente desde 1928-01-12 (codigo-civil-art-1).
+
+| Disposición | Archivo |
+| --- | --- |
+| Artículo 1 | [art-001.md](art-001.md) |
+| Artículo 2 | [art-002.md](art-002.md) |
