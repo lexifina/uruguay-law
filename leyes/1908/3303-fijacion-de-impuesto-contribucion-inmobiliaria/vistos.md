@@ -1,0 +1,9 @@
+# Vistos y considerandos
+
+Regúlase la Contribución Inmobiliaria que regirá para el departamento de
+Montevideo durante el ejercicio 1908 - 1909, la que recaerá sobre el
+valor de la tierra y construcciones de todo género, determinándose el
+valor de las propiedades.
+Establécese la forma en que se abonará la contribución inmobiliaria y la competencia de los jueces en materia de juicios, atendiendo al lugar en donde esté situada la propiedad, rigiéndose por el procedimiento
+prescripto por la ley para los juicios breves y sumarios con arreglo a
+las disposiciones del Código de Procedimiento Civil.
