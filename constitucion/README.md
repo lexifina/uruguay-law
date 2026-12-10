@@ -365,3 +365,5 @@ Constitución · 5 versions, from 1967-02-15 (latest in force: 2004-10-31) · <h
 | Disposición transitoria y especial Z) | [disp-trans-z.md](disp-trans-z.md) | 1 | 1996-12-08 |
 | Disposición transitoria y especial Z') | [disp-trans-z-prima.md](disp-trans-z-prima.md) | 1 | 1996-12-08 |
 | Disposición transitoria y especial Z'') | [disp-trans-z-segunda.md](disp-trans-z-segunda.md) | 1 | 2004-10-31 |
+
+`notes.json`: IMPO notes on 291 articles (wording source per plebiscite, regulating and interpreting laws, cross references) and two spent transitional provisions (B, R).
