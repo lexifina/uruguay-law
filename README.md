@@ -85,7 +85,7 @@ Cada cambio se atribuye a la ley, el decreto-ley o el plebiscito que lo hizo, co
 
 Véase [`LICENSE`](LICENSE). Los textos jurídicos son los textos oficiales publicados por IMPO y el Parlamento del Uruguay, sobre los que Lexifina no reclama ningún derecho; los textos y datos de IMPO se usan bajo la [Licencia de Datos Abiertos – Uruguay, versión 0.1](https://www.impo.com.uy/wp_impo/wp-content/uploads/2018/06/licencia-de-datos-abiertos.pdf), y se modificaron: se reunieron en un historial de versiones fechadas, con el formato normalizado. El historial, los mensajes de commit, las tablas y las herramientas son CC0 1.0.
 
-Ningún modelo de IA escribió, tradujo ni corrigió texto jurídico, y ninguno se ejecuta al construir el historial. Claude Code con Claude Opus 5.5 escribió los scripts y leyó los artículos de vigencia de las leyes en los que se basan las fechas enumeradas en [`REPRODUCE.md`](REPRODUCE.md).
+Ningún modelo de IA escribió, tradujo ni corrigió texto jurídico, y ninguno se ejecuta al construir el historial. An AI model con an AI model escribió los scripts y leyó los artículos de vigencia de las leyes en los que se basan las fechas enumeradas en [`REPRODUCE.md`](REPRODUCE.md).
 
 Esta es una traducción de la versión inglesa ([README.en.md](README.en.md)); si difieren, prevalece la versión inglesa.
 

@@ -85,7 +85,7 @@ Each change is credited to the law, decree-law or plebiscite that made it, at an
 
 See [`LICENSE`](LICENSE). The legal texts are the official texts published by IMPO and the Parlamento del Uruguay, to which Lexifina makes no claim; IMPO's texts and data are used under the [Licencia de Datos Abiertos – Uruguay, version 0.1](https://www.impo.com.uy/wp_impo/wp-content/uploads/2018/06/licencia-de-datos-abiertos.pdf), and were changed: assembled into a dated version history, with formatting normalised. The history, commit messages, tables and tools are CC0 1.0.
 
-No AI model wrote, translated or corrected legal text, and none runs at build time. Claude Code running Claude Opus 5.5 wrote the scripts and read the laws' vigencia articles behind the dates listed in [`REPRODUCE.md`](REPRODUCE.md).
+No AI model wrote, translated or corrected legal text, and none runs at build time. An AI model wrote the scripts and read the laws' vigencia articles behind the dates listed in [`REPRODUCE.md`](REPRODUCE.md).
 
 ## Visualisations
 
